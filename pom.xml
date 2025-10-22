@@ -575,11 +575,11 @@
 				<artifactId>guava</artifactId>
 				<version>33.4.8-jre</version>
 			</dependency>
-			<dependency>
+			<!-- <dependency>
 			    <groupId>jakarta.xml.bind</groupId>
 			    <artifactId>jakarta.xml.bind-api</artifactId>
 			    <version>4.0.2</version>
-			</dependency>
+			</dependency> -->
 			<dependency>
 				<groupId>com.sun.mail</groupId>
 				<artifactId>javax.mail</artifactId>
@@ -677,7 +677,7 @@
 				<plugin>
 					<groupId>org.apache.maven.plugins</groupId>
 					<artifactId>maven-dependency-plugin</artifactId>
-					<version>3.8.1</version>
+					<version>3.1.0</version>
 				</plugin>
 				<plugin>
 					<groupId>org.codehaus.mojo</groupId>
@@ -934,7 +934,7 @@
 					<configuration>
 						<rules>
 							<requireMavenVersion>
-								<version>3.8.0</version>
+								<version>3.1.0</version>
 							</requireMavenVersion>
 						</rules>
 					</configuration>
@@ -1313,7 +1313,7 @@
 
 	<properties>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-		<javaCompilerVersion>21</javaCompilerVersion>
+		<javaCompilerVersion>17</javaCompilerVersion>
 		<maven.build.timestamp.format>yyyy-MM-dd HH:mm</maven.build.timestamp.format>
 		<TIMESTAMP>${maven.build.timestamp}</TIMESTAMP>
 
